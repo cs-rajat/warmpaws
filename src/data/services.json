@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+    "image": "https://i.postimg.cc/qM2sxHv7/puff-750x.webp",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+    "image": "https://i.postimg.cc/W134b0Kx/paw-care.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Heated Bed Setup Consultation",
+    "providerName": "WarmPaws",
+    "providerEmail": "support@warmpaws.com",
+    "price": 20,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Advice on choosing and setting up safe heated beds and pads for pets.",
+    "image": "https://i.postimg.cc/RVbBdysP/682441497fa02.webp",
+    "category": "Housing"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Winter Nutrition Plan",
+    "providerName": "NutriPets",
+    "providerEmail": "care@nutripets.com",
+    "price": 40,
+    "rating": 4.6,
+    "slotsAvailable": 2,
+    "description": "Tailored diet plan to help pets maintain healthy weight and coat in colder months.",
+    "image": "https://i.postimg.cc/PrCcXxyV/Destination-1-900x600-2-900x600-1-900x600-1-900x600.jpg",
+    "category": "Health"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Paw Balm & Boot Fitting",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 18,
+    "rating": 4.85,
+    "slotsAvailable": 5,
+    "description": "Protect paws from ice, salt and cold with moisturizing balms and boot fittings.",
+    "image": "https://i.postimg.cc/XqRg7VNL/Getty-Images-1279451556-scaled-jpg-optimal.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Cold-Weather Senior Pet Checkup",
+    "providerName": "SeniorPaws Clinic",
+    "providerEmail": "appointments@seniorpaws.com",
+    "price": 50,
+    "rating": 4.95,
+    "slotsAvailable": 3,
+    "description": "Comprehensive checkup for senior pets to ensure they tolerate cold safely.",
+    "image": "https://i.postimg.cc/j5G8C6ZC/heroimage0-435599001710795685.jpg",
+    "category": "Health"
+  }
+]
